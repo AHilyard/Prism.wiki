@@ -41,16 +41,23 @@ Convenient getters to easily access components of a color in RGB or HSV color mo
   * `value()` - Note that the `getValue()` method will instead retrieve the (current) underlying color's full ARGB int value, don't confuse the two.
 
 #### util.ColorUtil
-This class contains many utility functions, most of which are used elsewhere throughout the library.
+This class contains many utility methods, most of which are used elsewhere throughout the library.
 
-* Color Model conversion functions <br/>
-There are several functions that convert from HSV to RGB and vice-versa, accepting either integer or float component variants.  Functions that convert to RGB or ARGB return an integer value representing the full color.  Functions that convert to HSV or AHSV return an array of floats containing HSV or AHSV components in the range 0.0 - 1.0.  All functions that don't accept an alpha value assume full (0xFF / 1.0) alpha. <br/>
+* Color Model conversion methods <br/>
+There are several methods that convert from HSV to RGB and vice-versa, accepting either integer or float component variants.  Methods that convert to RGB or ARGB return an integer value representing the full color.  Methods that convert to HSV or AHSV return an array of floats containing HSV or AHSV components in the range 0.0 - 1.0.  All methods that don't accept an alpha value assume full (0xFF / 1.0) alpha. <br/>
   * `HSVtoRGB`
   * `AHSVtoARGB`
   * `RGBtoHSV`
   * `ARGBtoAHSV`
 
-* Component combiner functions <br/>
-These functions simply accept either ARGB or RGB components and return the full color as an integer value. <br/>
+* Component combiner methods <br/>
+These methods simply accept either ARGB or RGB components and return the full color as an integer value. <br/>
   * `combineARGB`
   * `combineRGB`
+
+#### util.ConfigHelper
+The ConfigHelper class contains helpful methods when adding configuration options for mods that utilize Prism. <br/>
+* `colorFormatDocumentation`<br/>
+This function returns a list of `ColorFormatDocumentation` records, each of which hold a name, description, and list of examples.  Each of these records describes one accepted format that Prism understands for describing a color.  These records can be used to add automatic documentation to any mod's configuration page to describe accepted color formats for color options. See "color format options" section for a list of currently-supported options.<br/>
+* 
+
