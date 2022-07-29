@@ -39,3 +39,18 @@ Convenient getters to easily access components of a color in RGB or HSV color mo
   * `hue()`
   * `saturation()`
   * `value()` - Note that the `getValue()` method will instead retrieve the (current) underlying color's full ARGB int value, don't confuse the two.
+
+#### util.ColorUtil
+This class contains many utility functions, most of which are used elsewhere throughout the library.
+
+* Color Model conversion functions <br/>
+There are several functions that convert from HSV to RGB and vice-versa, accepting either integer or float component variants.  Functions that convert to RGB or ARGB return an integer value representing the full color.  Functions that convert to HSV or AHSV return an array of floats containing HSV or AHSV components in the range 0.0 - 1.0.  All functions that don't accept an alpha value assume full (0xFF / 1.0) alpha. <br/>
+  * `HSVtoRGB`
+  * `AHSVtoARGB`
+  * `RGBtoHSV`
+  * `ARGBtoAHSV`
+
+* Component combiner functions <br/>
+These functions simply accept either ARGB or RGB components and return the full color as an integer value. <br/>
+  * `combineARGB`
+  * `combineRGB`
