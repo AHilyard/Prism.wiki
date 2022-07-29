@@ -24,8 +24,18 @@ You can create an animated color by using one of the constructors that takes a l
 This will result in a color that smoothly fades from one color in the provided list to the next, completing the full list in the given duration (in seconds).  Once the last color is displayed, it will fade back to the starting color and repeat the process.
 
 * Factory methods <br/>
-DynamicColor has many factory methods to quickly and easily create colors given color components.  These factory methods all have int and float versions, where the int versions take values from 0-255 (except hue, which is 0-359) and the float versions take values from 0.0 to 1.0:
-* `fromRGB`
-* `fromARGB`
-* `fromHSV`
-* `fromAHSV`
+There are many factory methods to quickly and easily create colors given color components.  These factory methods all have int and float versions, where the int versions take values from 0-255 (except hue, which is 0-359) and the float versions take values from 0.0 to 1.0:
+  * `fromRGB`
+  * `fromARGB`
+  * `fromHSV`
+  * `fromAHSV`
+
+* Component getters <br/>
+Convenient getters to easily access components of a color in RGB or HSV color models.  For animated colors, these will retrieve the currently-displayed color's components.
+  * `alpha()`
+  * `red()`
+  * `green()`
+  * `blue()`
+  * `hue()`
+  * `saturation()`
+  * `value()` - Note that the `getValue()` method will instead retrieve the (current) underlying color's full ARGB int value, don't confuse the two.
