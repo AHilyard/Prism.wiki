@@ -95,13 +95,13 @@ Modifiers are specified with the format `<+, -, or =><h, s, v, r, g, b, or a><am
 * **Animated color**<br/>
 Animated colors fade from one definition to another in sequence.  They are specified with the format `"<duration in seconds>_<list of color definitions separated by underscores>"`.
 #### Examples
-* "#D2A"
-* "#CC00E2EE"
-* 4278251143
-* "dark_purple"
-* "gold"
-* "red+h15"
-* "#F4C-r150+v10=a40"
-* "10_black_#7FFF00"
-* "5.5_gold_orange_orangered"
-* "20_mediumspringgreen_mediumspringgreen+h30"
+* `"#D2A"`
+* `"#CC00E2EE"`
+* `4278251143`
+* `"dark_purple"`
+* `"gold"`
+* `"red+h15"`
+* `"#F4C-r150+v10=a40"`
+* `"10_black_#7FFF00"`
+* `"5.5_gold_orange_orangered"`
+* `"20_mediumspringgreen_mediumspringgreen+h30"`
